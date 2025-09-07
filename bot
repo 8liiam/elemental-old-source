@@ -3,7 +3,7 @@ getgenv().ScriptSettings = {
     Configs = {
         Prefix = ".",  ---REMEMBER THIS PREFIX
         Mask = "ninja", 
-        Gun = "ak47", 
+        Gun = "lmg", 
         Melee = "stop",
         FPSCap = 0,
         CameraOnMain = true,  -- having this true makes buying more effecient
@@ -40,76 +40,6 @@ getgenv().ScriptCommands = {
     ["Gun Sky Player"] = "gsky",
     ["Whitelist Player"] = "whitelist", 
     ["Unwhitelist Player"] = "unwhitelist", 
-    ["Unwhitelist Everybody"] = "unwhitelistall", 
-    ["Teleport Player"] = "tp", 
-    ["Change Auto Save Position"] = "apos",
-    ["Change Teleport Method"] = "ctp",
-    ["Change Attack Mode"] = "cattack", 
-    ["Change Attack Gun"] = "cgattack", 
-    ["Change Mask"] = "cmask", 
-    ["View Player"] = "view",
-    ["Lettuce Farm"] = "lfarm",
-    ["Weight Farm"] = "wfarm",
-    ["Cash Farm"] = "cfarm",
-    ["Stomp Farm"] = "sfarm",
-    ["Auto Get Back"] = "getback",
-    ["Auto Heal"] = "aheal",
-    ["Auto Armor"] = "aarmor",
-    ["Auto Drop Cash"] = "adrop",
-    ["Kill Aura"] = "aura",
-    ["Team"] = "team",
-    ["UnteamAll"] = "unteamall",
-    ["ToggleMask"] = "amask"
-}
-loadstring(game:HttpGet("https://raw.githubusercontent.com/yuvic123/Skidov1.2-stand/refs/heads/main/V1.4"))()
-Comments
-bbbjkbj
-bbbjkbj
-75 days
-  2.16 KB |  
-  
-getgenv().ScriptSettings = {
-    MainAccount = "Sanha138",  -- Main account username
-    Configs = {
-        Prefix = ".",  ---REMEMBER THIS PREFIX
-        Mask = "ninja", 
-        Gun = "ak47", 
-        Melee = "stop",
-        FPSCap = 0,
-        CameraOnMain = true,  -- having this true makes buying more effecient
-    },
-}
- 
-getgenv().ScriptCommands = {
-    ["Fix Script"] = "fix", 
-    ["Reset Stand"] = "reset", 
-    ["Ascend"] = "s", 
-    ["Descend"] = "vanish", 
-    ["Stand Position"] = "cpos", 
-    ["Frame Player"] = "give", 
-    ["Auto Save Toggle"] = "asave", 
-    ["Auto Save Player"] = "psave",
-    ["UnAuto Save Player"] = "unpsave",
-    ["UnAuto Save All "] = "unpsaveall",
-    ["Kill Player"] = "kill", 
-    ["Loop Kill Player"] = "lkill", 
-    ["Knock Player"] = "knock", 
-    ["Loop Knock Player"] = "lknock", 
-    ["Bring Player"] = "bring", 
-    ["Drop Player"] = "drop", 
-    ["Gun Bring Player"] = "gbring", 
-    ["Loop Gun Knock Player"] = "lgknock", 
-    ["Loop Gun Kill Player"] = "lgkill", 
-    ["Gun Knock Player"] = "gknock", 
-    ["Gun Kill Player"] = "gkill", 
-    ["Bend Player"] = "bend",
-    ["Blow Player"] = "blow",
-    ["Void Player"] = "void", 
-    ["Gun Void Player"] = "gvoid", 
-    ["Sky Player"] = "sky",
-    ["Gun Sky Player"] = "gsky",
-    ["Whitelist Player"] = "perm, 
-    ["Unwhitelist Player"] = "unperm", 
     ["Unwhitelist Everybody"] = "unwhitelistall", 
     ["Teleport Player"] = "tp", 
     ["Change Auto Save Position"] = "apos",
